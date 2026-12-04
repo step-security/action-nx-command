@@ -21,11 +21,11 @@ projects. This behavior can be modified using the different inputs (see below).
 ```yaml
 ---
 - name: Checkout
-  uses: actions/checkout@v5
+  uses: actions/checkout@v7
   with:
     fetch-depth: 0
 
-- uses: dkhunt27/nx-command@v1
+- uses: step-security/action-nx-command@v1
   with:
     targets: lint,build,deploy
 ```
@@ -81,7 +81,7 @@ default behavior.**
 
 ```yaml
 ---
-- uses: dkhunt27/nx-command@v1
+- uses: step-security/action-nx-command@v1
   with:
     targets: build
     affected: 'true' # Defaults to true, therefore optional
@@ -94,7 +94,7 @@ the workspace.
 
 ```yaml
 ---
-- uses: dkhunt27/nx-command@v1
+- uses: step-security/action-nx-command@v1
   with:
     targets: lint,test,build
     all: 'true'
@@ -106,7 +106,7 @@ This will run the `build` target on the `frontend` and `backend` projects only.
 
 ```yaml
 ---
-- uses: dkhunt27/nx-command@v1
+- uses: step-security/action-nx-command@v1
   with:
     targets: build
     projects: frontend,backend
@@ -121,7 +121,7 @@ extra logging and run 3 tasks in parallel
 
 ```yaml
 ---
-- uses: dkhunt27/nx-command@v1
+- uses: step-security/action-nx-command@v1
   with:
     targets: build
     args: --skip-nx-cloud --verbose --parallel=3

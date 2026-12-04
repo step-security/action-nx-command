@@ -1,6 +1,6 @@
 name: NX Command
 description: git action that executes NX commands
-author: dkhunt27
+author: 'step-security'
 
 branding:
   icon: command
@@ -61,5 +61,5 @@ inputs:
     required: false
 
 runs:
-  using: node20
+  using: node24
   main: dist/index.js
