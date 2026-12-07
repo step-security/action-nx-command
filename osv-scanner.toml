@@ -1,0 +1,91 @@
+[[IgnoredVulns]]
+id = "GHSA-2m5v-pch6-74hx"
+reason = "Requires custom checkServerIdentity TLS callback which this action does not set"
+
+[[IgnoredVulns]]
+id = "GHSA-qrxm-fqhp-jwvm"
+reason = "Requires malicious trusted endpoint performing TLS renegotiation; GitHub API will not do this"
+
+[[IgnoredVulns]]
+id = "GHSA-v9p9-hfj2-hcw8"
+reason = "Requires WebSocket usage; this action uses HTTP only"
+
+[[IgnoredVulns]]
+id = "GHSA-vrm6-8vpv-qv8q"
+reason = "Requires WebSocket usage; this action uses HTTP only"
+
+[[IgnoredVulns]]
+id = "GHSA-vxpw-j846-p89q"
+reason = "Requires WebSocket usage; this action uses HTTP only"
+
+[[IgnoredVulns]]
+id = "GHSA-gxm5-99cw-xjw9"
+reason = "Requires parsing multipart form data; this action never parses multipart data"
+
+[[IgnoredVulns]]
+id = "GHSA-x8mw-p69m-v3mx"
+reason = "Requires parsing multipart form data; this action never parses multipart data"
+
+[[IgnoredVulns]]
+id = "GHSA-2mjp-6q6p-2qxm"
+reason = "HTTP request smuggling via intermediary; action makes direct outbound requests to trusted endpoints only"
+
+[[IgnoredVulns]]
+id = "GHSA-35p6-xmwp-9g52"
+reason = "Requires malicious upstream server on keep-alive socket; endpoints are trusted"
+
+[[IgnoredVulns]]
+id = "GHSA-4992-7rv2-5pvq"
+reason = "Requires use of the upgrade option; not used in this action"
+
+[[IgnoredVulns]]
+id = "GHSA-8xcm-r25x-g524"
+reason = "Response desynchronization only relevant when acting as a proxy; this action is a terminal HTTP client"
+
+[[IgnoredVulns]]
+id = "GHSA-9fm3-97px-rjf6"
+reason = "Requires WebSocket usage; this action uses HTTP only"
+
+[[IgnoredVulns]]
+id = "GHSA-g8m3-5g58-fq7m"
+reason = "Requires malicious compressed response from trusted endpoint; not applicable"
+
+[[IgnoredVulns]]
+id = "GHSA-g9mf-h72j-4rw9"
+reason = "Requires attacker-controlled Blob input to dispatcher; not applicable in a simple API request flow"
+
+[[IgnoredVulns]]
+id = "GHSA-m8rv-5g2x-5cg5"
+reason = "Cookie downgrade only matters if relaying cookies from untrusted servers; not applicable"
+
+[[IgnoredVulns]]
+id = "GHSA-p88m-4jfj-68fv"
+reason = "Cookie header injection only dangerous when relaying to downstream clients; action is a terminal HTTP client"
+
+[[IgnoredVulns]]
+id = "GHSA-r53p-7pc4-xj5r"
+reason = "Response splitting via retry interceptor only relevant when acting as a proxy; not applicable"
+
+[[IgnoredVulns]]
+id = "GHSA-v3r7-h72x-cjcm"
+reason = "Requires user-controlled input into cookie domain setting; not applicable"
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "glob is a devDependency used only during build; not bundled into dist"
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob is a devDependency used only during build; not bundled into dist"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob is a devDependency used only during build; not bundled into dist"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch is a devDependency used only during build; not bundled into dist"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch is a devDependency used only during build; not bundled into dist"

@@ -35,7 +35,6 @@
     "format:write": "npx prettier --write .",
     "format:check": "npx prettier --check .",
     "lint": "npx eslint .",
-    "local-action": "npx @github/local-action . src/main.ts .env",
     "package": "npx rollup --config rollup.config.ts --configPlugin @rollup/plugin-typescript",
     "package:watch": "npm run package -- --watch",
     "test": "NODE_OPTIONS=--experimental-vm-modules NODE_NO_WARNINGS=1 npx jest",
@@ -43,13 +42,12 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^2.0.0",
     "action-nx-command-wrapper": "^0.0.16",
     "axios": "^1.21.0"
   },
   "devDependencies": {
     "@eslint/compat": "^1.4.0",
-    "@github/local-action": "^6.0.2",
     "@rollup/plugin-commonjs": "^28.0.9",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
@@ -70,6 +68,7 @@
     "rollup": "^4.52.5",
     "ts-jest": "^29.4.5",
     "ts-jest-resolver": "^2.0.1",
+    "tslib": "^2.9.1",
     "typescript": "^5.9.3"
   },
   "optionalDependencies": {
